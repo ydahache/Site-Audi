@@ -1,0 +1,410 @@
+/* Général */
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: sans-serif;
+    font-size: 15px;
+}
+a{
+    text-decoration: none !important;
+    color: #6c6c6c;
+}
+.wrapper{
+    widows: 940px;
+    margin: 0 auto;
+    padding: 0 10px;
+}
+ul{
+    list-style: none;
+}
+
+/* Header */
+
+header{
+    height: 90px;
+    margin:  0 90px;
+}
+.image-audi{
+    float: left;
+    margin-top: 25px;
+    margin-right: 40px;
+}
+header nav{
+    float:  left;
+    margin-top: 30px;
+}
+header nav ul li{
+    display: inline-block;
+}
+header nav ul li a{
+    margin-right: 30px;
+    font-size: 21px;
+}
+header nav ul li a:hover{
+    margin-right: 30px;
+    font-size: 21px;
+    color: #232323;
+}
+.loop{
+    float: right;
+    margin-top: 30px;
+    margin-right: 50px;
+}
+
+/* MAIN-IMG */
+#main-img video{
+    position: absolute;
+    width: 100%;
+    height: 790px;
+    object-fit: cover;
+  }
+.text{
+    position: absolute;
+    margin-top: 100px;
+    margin-left: 100px;
+    font-size: 60px;
+    color: #fff;
+    display: flex;
+    font-family: 'Electrolize', sans-serif;
+}
+.button1{
+    position: absolute;
+    margin-top: 150px;
+    font-size: 21px;
+    background: #fff;
+    text-align: center;
+    line-height: 70px;
+    width: 330px;
+}
+.button2{
+    position: absolute;
+    margin-top: 150px;
+    font-size: 21px;
+    text-align: center;
+    line-height: 68px;
+    width: 430px;
+    margin-left: 335px;
+    border:1px ridge #fff;
+}
+.button1:hover{
+    position: absolute;
+    margin-top: 150px;
+    font-size: 21px;
+    background: #c2b9b9;
+    text-align: center;
+    line-height: 70px;
+    width: 330px;
+}
+.button2:hover{
+    position: absolute;
+    margin-top: 150px;
+    font-size: 21px;
+    text-align: center;
+    background: #aea2a2;
+    line-height: 68px;
+    width: 430px;
+    margin-left: 335px;
+    border:1px ridge #fff;
+}
+
+/* DISPO */
+
+#dispo{
+    background-color: #323131;
+    height: 120px;
+    margin:  auto;
+}
+#dispo h2{
+    float: left;
+    font-size: 27px;
+    margin-top: 23px;
+    margin-left: 85px;
+    color: #fff;
+}
+#dispo nav{
+    float:  left;
+    margin: 40px;
+    font-size: 25px;
+    margin-top: 30px;
+}
+#dispo nav p{
+    color: #323131;
+    font-size: 15px;
+}
+#dispo nav select{
+    font-size: 23px;
+    color: #fff;
+    margin-right: 40px;
+    border-top: 3px;
+    border-left: none;
+    border-right: none;
+    outline: 0;
+    width: 360px;
+    background-color: #5a5959;
+    border-radius: 5px;
+}
+#dispo nav a{
+    font-size: 22px;
+    margin-right: 50px;
+    color: #ebeaea;
+}
+
+/* BANDE */
+#bande{
+    height: 40px;
+    color: #fff;
+    background-color: #595858;
+    font-size: 17px;
+    padding: 25px;
+}
+#bande p {
+    margin-left: 60px;
+}
+
+/* MODELES */
+
+#navigation{
+    margin: 50px auto 10px 40px;
+    font-size: 20px;
+    color: #464444;
+    height: 90px;
+}
+#navigation nav{
+    float:  left;
+    margin-top: 20px;
+    height: 90px;
+}
+#navigation nav ul li{
+    display: inline-block;
+}
+#navigation nav ul li a{
+    margin-left: 40px;
+    font-size: 21px;
+}
+#navigation nav ul li a:hover{
+    font-size: 21px;
+    color: #000;
+}
+#modeles nav{
+    float:  left;
+    margin-top: 40px;
+    text-align: center;
+    font-size: 20px;}
+#modeles nav ul li{
+    display: inline-block;
+}
+#myCarousel{
+    height: 450px;
+    margin: 40px;
+}
+.carousel-inner img{
+    height: 125px;
+    object-fit: contain;
+    transition: transform 0.3s ease, box-shadow 0.4s ease;
+    cursor: pointer; 
+}
+
+.button-3{
+    position: absolute;
+    width: 15px;
+    padding-top: 120px;
+    padding-left: 30px;
+}
+.carousel-inner h4{
+    padding-top: 40px;
+    font-size: 25px;
+    font-family: 'IBM Plex Sans', sans-serif;
+}
+
+
+/* PROMOTION */
+
+#promotion{
+    height: 600px;
+    text-align: center;
+    margin-top: 10px;
+}
+.man-promotion h2{
+    margin-top: 110px;
+    font-size: 80px;
+    font-family: 'IBM Plex Sans', sans-serif;
+}
+.man-promotion p{
+    margin-top: 25px;
+    font-size: 21px;
+    color: #323131;
+    margin-bottom: 60px;
+    line-height: 30px;
+}
+.button-5{
+    border:1px ridge #000;
+    background-color: #000;
+    font-size: 21px;
+    line-height: 70px;
+    padding: 25px 60px;
+    color: #fff;
+}
+.button-5:hover{
+    border:1px ridge #000;
+    background-color: #2d2c2c;
+    font-size: 21px;
+    line-height: 70px;
+    padding: 25px 60px;
+    color: #fff;
+}
+
+/* SECONMAIN */
+
+#secondmain{
+    height: 1920px;
+    width: 1550px;
+    background-image: url(images/RS1920x1920_e-tron_GT_290923.jpg);
+}
+.container{
+    background-color: #fff;
+    height: 450px;
+    width: 1160px;
+    position: absolute;
+    margin: 230px;
+    margin-top: 100px;
+}
+.offre-1 h1{
+    font-size: 60px;
+    margin-top: 30px;
+    margin-left: 80px;
+    line-height: 70px;
+    font-family: 'Kanit', sans-serif;
+}
+.offre-1 p{
+    margin: 20px 80px;
+    font-size: 21px;
+    line-height:  30px;
+    color: #323131;
+}
+.button-4{
+    border:1px ridge #000;
+    position: absolute;
+    font-size: 21px;
+    color: #000;
+    text-align: center;
+    line-height: 70px;
+    width: 310px;
+    margin-left: 80px;
+    margin-top: 10px;
+}
+.button-4:hover{
+    color: rgb(70, 69, 69);
+}
+
+/* OCCASION */
+
+#occasion{
+    height: 950px;
+}
+.car-occase img{
+    margin: 95px 230px;
+    height: 750px;
+    width: 750px;
+    color:#000;
+}
+.car-title{
+    float: left;
+}
+.car-occase h2{
+    float: right;
+    margin-top: 300px;
+    margin-right: 200px;
+    font-size: 60px;
+    font-family: 'IBM Plex Sans', sans-serif;
+    font-weight: bold;
+    line-height: 60px;
+    color: #fff;
+}
+.button-6{
+    border:1px ridge #000;
+    position: absolute;
+    font-size: 21px;
+    color: #000;
+    text-align: center;
+    line-height: 70px;
+    width: 310px;
+    margin-left: 80px;
+    margin-top: 10px;
+}
+
+/* NOS_OFFRE */
+
+#Nos_Offre{
+    height: 1080px;
+    width: 1550x;
+    background-image: url(images/Nos_Offre1920x1080_Nos_Offres_290923.jpg);
+}
+
+/* ENERGIE */
+
+#energie{
+    height: 2500px;
+    margin-top: 150px;
+}
+.taux-energie_1 img{
+    height: 330px;
+    width: 560px;
+    margin-left: 40px;
+}
+.taux-energie_1 h3{
+    font-size: 25px;
+    margin-left: 40px;
+    margin-bottom: 15px;
+}
+.taux-energie_1 p{
+    margin-left: 40px;
+    font-size: 23px;
+}
+.taux-energie_1 nav ul{
+    display: inline-block;
+}
+.taux-energie_1 nav ul p{
+    line-height: 30px;
+    margin-bottom: 150px;
+    color: #2d2c2c;
+    font-size: 21px;
+}
+.taux-energie_2 img{
+    height: 510px;
+    width: 900px;
+}
+
+/* FINANCE */
+
+#finance{
+    height: 570px;
+}
+.financement{
+    margin: 200px 70px;
+    font-size: 17px;
+    font-family: 'Kanit', sans-serif;
+}
+/* FOOTER */
+
+footer{
+    height: 1230px;
+    background-color: #000;
+}
+
+#fin-dePage h3{
+    color: #fff;
+    padding: 130px 120px 140px;
+    font-size: 23px;
+}
+#fin-dePage p{
+    color: #e3dede;
+    font-size: 17px;
+    padding-left: 120px;
+    line-height: 25px;
+}
+#fin-dePage p  a{
+    color: #fff;
+    font-size: 16px;
+}
